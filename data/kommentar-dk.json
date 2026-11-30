@@ -1,8 +1,8 @@
 {
-  "genereret": "2026-11-28T01:54:23Z",
-  "data_til_og_med": "2026-11-28",
+  "genereret": "2026-11-30T07:06:07Z",
+  "data_til_og_med": "2026-11-30",
   "kilde": "Beregnet af landbrugstal.dk ud fra sitets egen tidsserie. Tallene stammer fra Danmarks Statistik, Arla, Danish Crown og Nationalbanken; sammenstillingen og udregningen er sitets egen.",
-  "tvaers": "Den seneste måned er kreaturnoteringen steget 1,63 procent, mens mælkeprisen er faldet 1,08 procent.",
+  "tvaers": null,
   "serier": [
     {
       "key": "maelkepris",
@@ -10,13 +10,13 @@
       "enhed": "øre/kg",
       "vaerdi": 340.1,
       "serie_start": "2026-06-19",
-      "serie_punkter": 94,
+      "serie_punkter": 95,
       "sidst_aendret": "2026-10-30",
-      "dage_uaendret": 29,
-      "aendring_30d_pct": -1.08,
+      "dage_uaendret": 31,
+      "aendring_30d_pct": 0.0,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "Mælkeprisen har stået uændret på 340,1 øre/kg siden 30. oktober, altså 29 dage. Det var et fald på 1,08 procent, og det er hele bevægelsen den seneste måned."
+      "tekst": "Mælkeprisen har stået uændret på 340,1 øre/kg siden 30. oktober, altså 31 dage."
     },
     {
       "key": "grisenotering",
@@ -24,13 +24,13 @@
       "enhed": "DKK/kg",
       "vaerdi": 7.5,
       "serie_start": "2026-06-18",
-      "serie_punkter": 90,
+      "serie_punkter": 91,
       "sidst_aendret": "2026-10-08",
-      "dage_uaendret": 51,
+      "dage_uaendret": 53,
       "aendring_30d_pct": 0.0,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "Grisenoteringen har stået uændret på 7,5 DKK/kg siden 8. oktober, altså 51 dage."
+      "tekst": "Grisenoteringen har stået uændret på 7,5 DKK/kg siden 8. oktober, altså 53 dage."
     },
     {
       "key": "kreaturnotering",
@@ -38,13 +38,13 @@
       "enhed": "DKK/kg",
       "vaerdi": 40.49,
       "serie_start": "2026-06-09",
-      "serie_punkter": 39,
+      "serie_punkter": 40,
       "sidst_aendret": "2026-11-27",
-      "dage_uaendret": 1,
-      "aendring_30d_pct": 1.63,
+      "dage_uaendret": 3,
+      "aendring_30d_pct": 1.12,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "Kreaturnoteringen gik op den 27. november, fra 40,04 til 40,49 DKK/kg. Over den seneste måned er den steget 1,63 procent."
+      "tekst": "Kreaturnoteringen gik op den 27. november, fra 40,04 til 40,49 DKK/kg. Over den seneste måned er den steget 1,12 procent."
     },
     {
       "key": "eur_dkk",
@@ -52,9 +52,9 @@
       "enhed": "DKK",
       "vaerdi": 7.4737,
       "serie_start": "2026-06-19",
-      "serie_punkter": 95,
+      "serie_punkter": 96,
       "sidst_aendret": "2026-11-26",
-      "dage_uaendret": 2,
+      "dage_uaendret": 4,
       "aendring_30d_pct": 0.0,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
@@ -66,13 +66,13 @@
       "enhed": "DKK",
       "vaerdi": 6.8209,
       "serie_start": "2026-06-19",
-      "serie_punkter": 95,
+      "serie_punkter": 96,
       "sidst_aendret": "2026-11-27",
-      "dage_uaendret": 1,
-      "aendring_30d_pct": 1.58,
+      "dage_uaendret": 3,
+      "aendring_30d_pct": 1.96,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "USD/DKK gik op den 27. november, fra 6,81 til 6,82 DKK. Over den seneste måned er den steget 1,58 procent."
+      "tekst": "USD/DKK gik op den 27. november, fra 6,81 til 6,82 DKK. Over den seneste måned er den steget 1,96 procent."
     }
   ]
 }
