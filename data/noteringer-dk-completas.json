@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:05:57Z",
+  "updated_at": "2026-12-04T11:06:01Z",
   "country": "DK",
   "source": "Arla DK; Danish Crown; Danmarks Statistik (LPRIS10); Nationalbanken; SEGES Farmtal Online",
   "source_url": "https://dk",
@@ -90,11 +90,11 @@
       "value": 40.49,
       "value_display": "40,49 DKK/kg",
       "unit": "DKK/kg",
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "source_url": "https://ejer.danishcrown.com/da-dk/andelsejere/kreatur/notering/aktuel-kreaturnotering/",
       "source_name": "Danish Crown",
       "stale": false,
-      "last_seen_date": "2026-11-30"
+      "last_seen_date": "2026-12-04"
     },
     {
       "key": "eur_dkk",
