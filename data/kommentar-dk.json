@@ -1,6 +1,6 @@
 {
-  "genereret": "2026-12-03T15:06:28Z",
-  "data_til_og_med": "2026-12-03",
+  "genereret": "2026-12-04T07:05:57Z",
+  "data_til_og_med": "2026-12-04",
   "kilde": "Beregnet af landbrugstal.dk ud fra sitets egen tidsserie. Tallene stammer fra Danmarks Statistik, Arla, Danish Crown og Nationalbanken; sammenstillingen og udregningen er sitets egen.",
   "tvaers": null,
   "serier": [
@@ -10,13 +10,13 @@
       "enhed": "øre/kg",
       "vaerdi": 340.1,
       "serie_start": "2026-06-19",
-      "serie_punkter": 98,
+      "serie_punkter": 99,
       "sidst_aendret": "2026-10-30",
-      "dage_uaendret": 34,
+      "dage_uaendret": 35,
       "aendring_30d_pct": 0.0,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "Mælkeprisen har stået uændret på 340,1 øre/kg siden 30. oktober, altså 34 dage."
+      "tekst": "Mælkeprisen har stået uændret på 340,1 øre/kg siden 30. oktober, altså 35 dage."
     },
     {
       "key": "grisenotering",
@@ -24,13 +24,13 @@
       "enhed": "DKK/kg",
       "vaerdi": 7.5,
       "serie_start": "2026-06-18",
-      "serie_punkter": 94,
+      "serie_punkter": 95,
       "sidst_aendret": "2026-10-08",
-      "dage_uaendret": 56,
+      "dage_uaendret": 57,
       "aendring_30d_pct": 0.0,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "Grisenoteringen har stået uændret på 7,5 DKK/kg siden 8. oktober, altså 56 dage."
+      "tekst": "Grisenoteringen har stået uændret på 7,5 DKK/kg siden 8. oktober, altså 57 dage."
     },
     {
       "key": "kreaturnotering",
@@ -52,10 +52,10 @@
       "enhed": "DKK",
       "vaerdi": 7.4733,
       "serie_start": "2026-06-19",
-      "serie_punkter": 99,
+      "serie_punkter": 100,
       "sidst_aendret": "2026-12-03",
-      "dage_uaendret": 0,
-      "aendring_30d_pct": -0.0,
+      "dage_uaendret": 1,
+      "aendring_30d_pct": -0.01,
       "hoejeste_i_serien": false,
       "laveste_i_serien": true,
       "tekst": "EUR/DKK er 7,47 DKK. Over den seneste måned er den stort set uændret. Det er det laveste niveau, siden serien her begyndte 19. juni."
@@ -66,13 +66,13 @@
       "enhed": "DKK",
       "vaerdi": 6.9025,
       "serie_start": "2026-06-19",
-      "serie_punkter": 99,
+      "serie_punkter": 100,
       "sidst_aendret": "2026-12-03",
-      "dage_uaendret": 0,
-      "aendring_30d_pct": 3.25,
+      "dage_uaendret": 1,
+      "aendring_30d_pct": 4.06,
       "hoejeste_i_serien": true,
       "laveste_i_serien": false,
-      "tekst": "USD/DKK gik op den 3. december, fra 6,88 til 6,9 DKK. Over den seneste måned er den steget 3,25 procent. Det er det højeste niveau, siden serien her begyndte 19. juni."
+      "tekst": "USD/DKK gik op den 3. december, fra 6,88 til 6,9 DKK. Over den seneste måned er den steget 4,06 procent. Det er det højeste niveau, siden serien her begyndte 19. juni."
     }
   ]
 }
