@@ -1,6 +1,6 @@
 {
-  "genereret": "2026-12-07T15:06:53Z",
-  "data_til_og_med": "2026-12-07",
+  "genereret": "2026-12-08T07:06:21Z",
+  "data_til_og_med": "2026-12-08",
   "kilde": "Beregnet af landbrugstal.dk ud fra sitets egen tidsserie. Tallene stammer fra Danmarks Statistik, Arla, Danish Crown og Nationalbanken; sammenstillingen og udregningen er sitets egen.",
   "tvaers": null,
   "serier": [
@@ -10,13 +10,13 @@
       "enhed": "øre/kg",
       "vaerdi": 340.1,
       "serie_start": "2026-06-19",
-      "serie_punkter": 100,
+      "serie_punkter": 101,
       "sidst_aendret": "2026-10-30",
-      "dage_uaendret": 38,
+      "dage_uaendret": 39,
       "aendring_30d_pct": 0.0,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "Mælkeprisen har stået uændret på 340,1 øre/kg siden 30. oktober, altså 38 dage."
+      "tekst": "Mælkeprisen har stået uændret på 340,1 øre/kg siden 30. oktober, altså 39 dage."
     },
     {
       "key": "grisenotering",
@@ -24,13 +24,13 @@
       "enhed": "DKK/kg",
       "vaerdi": 7.5,
       "serie_start": "2026-06-18",
-      "serie_punkter": 96,
+      "serie_punkter": 97,
       "sidst_aendret": "2026-10-08",
-      "dage_uaendret": 60,
+      "dage_uaendret": 61,
       "aendring_30d_pct": 0.0,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "Grisenoteringen har stået uændret på 7,5 DKK/kg siden 8. oktober, altså 60 dage."
+      "tekst": "Grisenoteringen har stået uændret på 7,5 DKK/kg siden 8. oktober, altså 61 dage."
     },
     {
       "key": "kreaturnotering",
@@ -52,9 +52,9 @@
       "enhed": "DKK",
       "vaerdi": 7.473400000000001,
       "serie_start": "2026-06-19",
-      "serie_punkter": 101,
+      "serie_punkter": 102,
       "sidst_aendret": "2026-12-07",
-      "dage_uaendret": 0,
+      "dage_uaendret": 1,
       "aendring_30d_pct": -0.02,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
@@ -66,9 +66,9 @@
       "enhed": "DKK",
       "vaerdi": 6.8784,
       "serie_start": "2026-06-19",
-      "serie_punkter": 101,
+      "serie_punkter": 102,
       "sidst_aendret": "2026-12-07",
-      "dage_uaendret": 0,
+      "dage_uaendret": 1,
       "aendring_30d_pct": 2.74,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
