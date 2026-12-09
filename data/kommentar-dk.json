@@ -1,5 +1,5 @@
 {
-  "genereret": "2026-12-09T07:06:31Z",
+  "genereret": "2026-12-09T15:08:15Z",
   "data_til_og_med": "2026-12-09",
   "kilde": "Beregnet af landbrugstal.dk ud fra sitets egen tidsserie. Tallene stammer fra Danmarks Statistik, Arla, Danish Crown og Nationalbanken; sammenstillingen og udregningen er sitets egen.",
   "tvaers": null,
@@ -50,12 +50,12 @@
       "key": "eur_dkk",
       "navn": "EUR/DKK",
       "enhed": "DKK",
-      "vaerdi": 7.4738999999999995,
+      "vaerdi": 7.4742,
       "serie_start": "2026-06-19",
       "serie_punkter": 103,
-      "sidst_aendret": "2026-12-08",
-      "dage_uaendret": 1,
-      "aendring_30d_pct": -0.02,
+      "sidst_aendret": "2026-12-09",
+      "dage_uaendret": 0,
+      "aendring_30d_pct": -0.01,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
       "tekst": "EUR/DKK er 7,47 DKK. Over den seneste måned er den stort set uændret."
@@ -64,15 +64,15 @@
       "key": "usd_dkk",
       "navn": "USD/DKK",
       "enhed": "DKK",
-      "vaerdi": 6.8909,
+      "vaerdi": 6.8697,
       "serie_start": "2026-06-19",
       "serie_punkter": 103,
-      "sidst_aendret": "2026-12-08",
-      "dage_uaendret": 1,
-      "aendring_30d_pct": 3.18,
+      "sidst_aendret": "2026-12-09",
+      "dage_uaendret": 0,
+      "aendring_30d_pct": 2.86,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "USD/DKK gik op den 8. december, fra 6,88 til 6,89 DKK. Over den seneste måned er den steget 3,18 procent."
+      "tekst": "USD/DKK gik ned den 9. december, fra 6,89 til 6,87 DKK. Over den seneste måned er den steget 2,86 procent."
     }
   ]
 }
