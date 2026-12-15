@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:29:08Z",
+  "updated_at": "2026-12-15T07:06:07Z",
   "country": "DK",
   "source": "Arla DK; Danish Crown; Danmarks Statistik (LPRIS10); Nationalbanken; SEGES Farmtal Online",
   "source_url": "https://dk",
@@ -8,27 +8,27 @@
       "key": "hvede",
       "icon": "hvede",
       "name": "Hvede",
-      "value": 142.0,
-      "value_display": "142,00 DKK/hkg",
+      "value": 151.0,
+      "value_display": "151,00 DKK/hkg",
       "unit": "DKK/hkg",
-      "date": "2026-09-01",
+      "date": "2026-10-01",
       "source_url": "https://www.statistikbanken.dk/LPRIS10",
       "source_name": "Danmarks Statistik (LPRIS10)",
       "stale": false,
-      "last_seen_date": "2026-09-01"
+      "last_seen_date": "2026-10-01"
     },
     {
       "key": "raps",
       "icon": "raps",
       "name": "Raps",
-      "value": 371.0,
-      "value_display": "371,00 DKK/hkg",
+      "value": 378.0,
+      "value_display": "378,00 DKK/hkg",
       "unit": "DKK/hkg",
-      "date": "2026-09-01",
+      "date": "2026-10-01",
       "source_url": "https://www.statistikbanken.dk/LPRIS10",
       "source_name": "Danmarks Statistik (LPRIS10)",
       "stale": false,
-      "last_seen_date": "2026-09-01"
+      "last_seen_date": "2026-10-01"
     },
     {
       "key": "maelkepris",
