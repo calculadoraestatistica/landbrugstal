@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:54:47Z",
+  "updated_at": "2026-12-16T15:06:05Z",
   "country": "DK",
   "source": "Arla DK; Danish Crown; Danmarks Statistik (LPRIS10); Nationalbanken; SEGES Farmtal Online",
   "source_url": "https://dk",
@@ -113,8 +113,8 @@
       "key": "usd_dkk",
       "icon": "usd_dkk",
       "name": "USD/DKK",
-      "value": 6.965199999999999,
-      "value_display": "6,97 DKK (per 1 USD)",
+      "value": 6.9841,
+      "value_display": "6,98 DKK (per 1 USD)",
       "unit": "DKK",
       "date": "2026-12-16",
       "source_url": "https://www.nationalbanken.dk/",

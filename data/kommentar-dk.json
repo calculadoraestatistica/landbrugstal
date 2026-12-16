@@ -1,5 +1,5 @@
 {
-  "genereret": "2026-12-16T02:54:48Z",
+  "genereret": "2026-12-16T15:06:06Z",
   "data_til_og_med": "2026-12-16",
   "kilde": "Beregnet af landbrugstal.dk ud fra sitets egen tidsserie. Tallene stammer fra Danmarks Statistik, Arla, Danish Crown og Nationalbanken; sammenstillingen og udregningen er sitets egen.",
   "tvaers": null,
@@ -64,15 +64,15 @@
       "key": "usd_dkk",
       "navn": "USD/DKK",
       "enhed": "DKK",
-      "vaerdi": 6.965199999999999,
+      "vaerdi": 6.9841,
       "serie_start": "2026-06-19",
       "serie_punkter": 109,
-      "sidst_aendret": "2026-12-15",
-      "dage_uaendret": 1,
-      "aendring_30d_pct": 2.63,
+      "sidst_aendret": "2026-12-16",
+      "dage_uaendret": 0,
+      "aendring_30d_pct": 2.9,
       "hoejeste_i_serien": true,
       "laveste_i_serien": false,
-      "tekst": "USD/DKK gik op den 15. december, fra 6,95 til 6,97 DKK. Over den seneste måned er den steget 2,63 procent. Det er det højeste niveau, siden serien her begyndte 19. juni."
+      "tekst": "USD/DKK gik op den 16. december, fra 6,97 til 6,98 DKK. Over den seneste måned er den steget 2,9 procent. Det er det højeste niveau, siden serien her begyndte 19. juni."
     }
   ]
 }
