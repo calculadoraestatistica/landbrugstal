@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:06:27Z",
+  "updated_at": "2026-12-18T07:06:07Z",
   "country": "DK",
   "source": "Arla DK; Danish Crown; Danmarks Statistik (LPRIS10); Nationalbanken; SEGES Farmtal Online",
   "source_url": "https://dk",
@@ -64,11 +64,11 @@
       "value": 340.1,
       "value_display": "340,10 øre/kg",
       "unit": "øre/kg",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source_url": "https://catalog.arla.com/ARLA/milk-price/arla-dk/",
       "source_name": "Arla DK",
       "stale": false,
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "key": "grisenotering",
@@ -77,11 +77,11 @@
       "value": 7.5,
       "value_display": "7,50 DKK/kg",
       "unit": "DKK/kg",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source_url": "https://ejer.danishcrown.com/da-dk/andelsejere/gris/notering/aktuel-grisenotering/",
       "source_name": "Danish Crown",
       "stale": false,
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "key": "kreaturnotering",
@@ -103,11 +103,11 @@
       "value": 7.4758000000000004,
       "value_display": "7,48 DKK (per 1 EUR)",
       "unit": "DKK",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source_url": "https://www.nationalbanken.dk/",
       "source_name": "Nationalbanken",
       "stale": false,
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "key": "usd_dkk",
@@ -116,11 +116,11 @@
       "value": 6.9796000000000005,
       "value_display": "6,98 DKK (per 1 USD)",
       "unit": "DKK",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source_url": "https://www.nationalbanken.dk/",
       "source_name": "Nationalbanken",
       "stale": false,
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     }
   ]
 }
