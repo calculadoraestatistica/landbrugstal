@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:06:27Z",
+  "updated_at": "2026-12-24T20:36:04Z",
   "country": "DK",
   "source": "Arla DK; Danish Crown; Danmarks Statistik (LPRIS10); Nationalbanken; SEGES Farmtal Online",
   "source_url": "https://dk",
@@ -74,17 +74,18 @@
       "last_seen_date": "2026-12-24"
     },
     {
-      "key": "grisenotering",
       "icon": "gris",
-      "name": "Grisenotering (basis 71-95,9 kg)",
-      "value": 7.5,
-      "value_display": "7,50 DKK/kg",
+      "name": "Grisenotering (basis)",
       "unit": "DKK/kg",
-      "date": "2026-12-24",
       "source_url": "https://ejer.danishcrown.com/da-dk/andelsejere/gris/notering/aktuel-grisenotering/",
       "source_name": "Danish Crown",
-      "stale": false,
-      "last_seen_date": "2026-12-24"
+      "key": "grisenotering",
+      "stale": true,
+      "value": 7.5,
+      "value_display": "7,50 DKK/kg",
+      "last_seen_date": "2026-12-24",
+      "last_seen_source": "Danish Crown",
+      "date": "2026-12-24"
     },
     {
       "key": "kreaturnotering",
