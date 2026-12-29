@@ -1,5 +1,5 @@
 {
-  "genereret": "2026-12-29T02:20:29Z",
+  "genereret": "2026-12-29T15:06:22Z",
   "data_til_og_med": "2026-12-29",
   "kilde": "Beregnet af landbrugstal.dk ud fra sitets egen tidsserie. Tallene stammer fra Danmarks Statistik, Arla, Danish Crown og Nationalbanken; sammenstillingen og udregningen er sitets egen.",
   "tvaers": null,
@@ -50,29 +50,29 @@
       "key": "eur_dkk",
       "navn": "EUR/DKK",
       "enhed": "DKK",
-      "vaerdi": 7.4747,
+      "vaerdi": 7.4758000000000004,
       "serie_start": "2026-06-19",
       "serie_punkter": 118,
-      "sidst_aendret": "2026-12-28",
-      "dage_uaendret": 1,
-      "aendring_30d_pct": 0.01,
+      "sidst_aendret": "2026-12-29",
+      "dage_uaendret": 0,
+      "aendring_30d_pct": 0.03,
       "hoejeste_i_serien": false,
       "laveste_i_serien": false,
-      "tekst": "EUR/DKK gik ned den 28. december, fra 7,48 til 7,47 DKK. Over den seneste måned er den stort set uændret."
+      "tekst": "EUR/DKK gik op den 29. december, fra 7,47 til 7,48 DKK. Over den seneste måned er den stort set uændret."
     },
     {
       "key": "usd_dkk",
       "navn": "USD/DKK",
       "enhed": "DKK",
-      "vaerdi": 7.0007,
+      "vaerdi": 7.0116,
       "serie_start": "2026-06-19",
       "serie_punkter": 118,
-      "sidst_aendret": "2026-12-28",
-      "dage_uaendret": 1,
-      "aendring_30d_pct": 2.64,
-      "hoejeste_i_serien": false,
+      "sidst_aendret": "2026-12-29",
+      "dage_uaendret": 0,
+      "aendring_30d_pct": 2.8,
+      "hoejeste_i_serien": true,
       "laveste_i_serien": false,
-      "tekst": "USD/DKK er 7 DKK. Over den seneste måned er den steget 2,64 procent."
+      "tekst": "USD/DKK gik op den 29. december, fra 7 til 7,01 DKK. Over den seneste måned er den steget 2,8 procent. Det er det højeste niveau, siden serien her begyndte 19. juni."
     }
   ]
 }
